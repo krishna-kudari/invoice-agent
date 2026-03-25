@@ -4,7 +4,7 @@ Static pages for **WhatsApp / Meta business verification**: home, privacy policy
 
 ## Before you publish
 
-1. Search in `docs/*.html` for `[Your Legal Business Name]`, `[privacy@yourdomain.com]`, `[Month Day, Year]`, etc., and replace with your real details.
+1. Review `docs/*.html` for accuracy (legal name, address, dates, email, phone) and update if anything changes.
 2. Commit the `docs/` folder to your GitHub repository.
 
 ## Enable GitHub Pages
